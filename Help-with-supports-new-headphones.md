@@ -1,1 +1,1 @@
-Download the **DeviceFinder ** tools
+Download the **DeviceFinder** tools
