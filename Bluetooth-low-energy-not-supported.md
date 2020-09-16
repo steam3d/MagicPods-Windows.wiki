@@ -7,4 +7,4 @@ You can try a few steps:
 3. Reboot your PC
 4. Try update bluetooth drivers
 
-_This error cannot be fixed programmatically, it is connected specifically with your PC._
+_This error can't be fixed programmatically, it is connected specifically with your PC._
