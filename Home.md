@@ -17,3 +17,5 @@ While main site is developing you can get information about app here.
 [Bluetooth low energy not supported](https://github.com/steam3d/MagicPods-Windows/wiki/Bluetooth-low-energy-not-supported)
 
 [Connectivity issues](https://github.com/steam3d/MagicPods-Windows/wiki/Connectivity-issues)
+
+[msvcp140.dll or vcruntime140.dll not found](https://github.com/steam3d/MagicPods-Windows/wiki/msvcp140.dll-or-vcruntime140.dll-not-found)
