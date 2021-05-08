@@ -1,6 +1,6 @@
 # Welcome to the MagicPods wiki!
 
-While main site is developing you can get information about app here.
+Wiki moved to https://magicpods.app/wiki/#/
 
 # Information
 
