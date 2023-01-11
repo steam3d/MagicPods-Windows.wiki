@@ -1,1 +1,0 @@
-Ask a question at github page or write your problem to MagicPods@outlook.com
